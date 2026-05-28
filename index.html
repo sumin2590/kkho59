@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<!-- saved from url=(0055)file:///C:/Users/sumin/Downloads/gwangjin_mobile_1.html -->
+<html lang="ko"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>살기 편한 행복광진 — 기호 2번 김경호</title>
+<meta property="og:title" content="살기 편한 행복광진 완성 — 기호 2번 김경호">
+<meta property="og:description" content="민선 9기 6대 분야 핵심 공약">
+<link href="./index_files/css2" rel="stylesheet">
+<script src="./index_files/html2canvas.min.js.다운로드"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: #edf2f7;
+    min-height: 100vh;
+    padding: 16px 12px 48px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .btn-dl {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto 16px;
+    padding: 14px 0;
+    background: #1a5fb4;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    font-family: 'Noto Sans KR', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 4px 14px rgba(26,95,180,0.35);
+    -webkit-tap-highlight-color: transparent;
+    transition: opacity .15s;
+  }
+  .btn-dl:active { opacity: .8; }
+  .btn-dl:disabled { opacity: .6; }
+
+  #capture {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+    background: #fff;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 4px 24px rgba(0,0,0,0.10);
+  }
+
+  /* header */
+  .hd {
+    background: linear-gradient(135deg, #0f2d5e 0%, #1a5fb4 60%, #2e86e8 100%);
+    padding: 28px 22px 24px;
+    position: relative;
+    overflow: hidden;
+  }
+  .hd::before {
+    content: ''; position: absolute;
+    width: 220px; height: 220px; border-radius: 50%;
+    background: rgba(255,255,255,0.06);
+    right: -50px; top: -60px;
+  }
+  .hd-badges { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 12px; }
+  .hd-badge {
+    font-size: 10px; font-weight: 600; letter-spacing: .06em;
+    padding: 3px 11px; border-radius: 20px;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff;
+  }
+  .hd-title {
+    font-size: 24px; font-weight: 900;
+    color: #fff; letter-spacing: -.5px; line-height: 1.25;
+    margin-bottom: 6px;
+  }
+  .hd-title em { color: #7dd3fc; font-style: normal; }
+  .hd-sub { font-size: 12px; color: rgba(255,255,255,.7); line-height: 1.6; }
+  .hd-sub strong { color: #7dd3fc; font-weight: 700; }
+
+  /* cards */
+  .cards { display: flex; flex-direction: column; }
+
+  .card {
+    padding: 18px 20px;
+    border-bottom: 1px solid #f3f3f3;
+  }
+  .card:last-child { border-bottom: none; }
+
+  .card-top { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .ico {
+    width: 36px; height: 36px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 18px; flex-shrink: 0;
+  }
+  .card-meta { display: flex; flex-direction: column; gap: 1px; }
+  .card-tag { font-size: 10px; font-weight: 700; letter-spacing: .06em; }
+  .card-title { font-size: 14px; font-weight: 700; color: #111827; }
+
+  .items { display: flex; flex-direction: column; gap: 5px; padding-left: 2px; }
+  .it { display: flex; align-items: flex-start; gap: 8px; font-size: 12.5px; color: #4b5563; line-height: 1.6; }
+  .dot { width: 5px; height: 5px; border-radius: 50%; flex-shrink: 0; margin-top: 7px; }
+
+  /* color themes */
+  .blue .ico  { background: #dbeafe; } .blue .card-tag  { color: #1d4ed8; } .blue .dot  { background: #3b82f6; }
+  .teal .ico  { background: #ccfbf1; } .teal .card-tag  { color: #0f766e; } .teal .dot  { background: #14b8a6; }
+  .violet .ico{ background: #ede9fe; } .violet .card-tag{ color: #5b21b6; } .violet .dot{ background: #7c3aed; }
+  .rose .ico  { background: #ffe4e6; } .rose .card-tag  { color: #9f1239; } .rose .dot  { background: #f43f5e; }
+  .amber .ico { background: #fef3c7; } .amber .card-tag { color: #92400e; } .amber .dot { background: #f59e0b; }
+  .green .ico { background: #dcfce7; } .green .card-tag { color: #14532d; } .green .dot { background: #22c55e; }
+
+  /* footer */
+  .ft {
+    background: #0f2d5e;
+    padding: 18px 22px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+  }
+  .ft-l { font-size: 11.5px; color: rgba(255,255,255,.6); line-height: 1.65; }
+  .ft-r { font-size: 15px; font-weight: 900; color: #fff; white-space: nowrap; }
+  .ft-r span { color: #7dd3fc; }
+</style>
+</head>
+<body>
+
+<button class="btn-dl" id="dlBtn" onclick="dl()">
+  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"></path>
+    <polyline points="7 10 12 15 17 10"></polyline>
+    <line x1="12" y1="15" x2="12" y2="3"></line>
+  </svg>
+  이미지로 저장
+</button>
+
+<div id="capture">
+
+  <div class="hd">
+    <div class="hd-badges">
+      <span class="hd-badge">민선 9기 완성</span>
+      <span class="hd-badge">광진구청장</span>
+      <span class="hd-badge">6대 핵심 공약</span>
+    </div>
+    <div class="hd-title">살기 편한 <em>행복광진</em> 완성</div>
+    <div class="hd-sub">
+      광진의 변화, 여기서 멈출 수 없습니다<br>
+      <strong>기호 2번 김경호</strong>
+    </div>
+  </div>
+
+  <div class="cards">
+
+    <div class="card blue">
+      <div class="card-top">
+        <div class="ico">🏗️</div>
+        <div class="card-meta">
+          <span class="card-tag">도시재생 &amp; 인프라</span>
+          <span class="card-title">주거·도시 대혁신</span>
+        </div>
+      </div>
+      <div class="items">
+        <div class="it"><div class="dot"></div><span>중곡·자양동 등 49개소 주거정비 신속 추진</span></div>
+        <div class="it"><div class="dot"></div><span>원주민·세입자 철저 보호</span></div>
+        <div class="it"><div class="dot"></div><span>소아청소년진료소·화양변전소 복합개발</span></div>
+        <div class="it"><div class="dot"></div><span>동서울터미날 현대화 사업</span></div>
+        <div class="it"><div class="dot"></div><span>어린이대공원 서울 센트럴파크 마스터플랜</span></div>
+        <div class="it"><div class="dot"></div><span>지하철 2호선 지하화 본격 추진</span></div>
+        <div class="it"><div class="dot"></div><span>동부간선도로 광진구간 조기 착공</span></div>
+        <div class="it"><div class="dot"></div><span>공영주차장 5,000면 조성</span></div>
+      </div>
+    </div>
+
+    <div class="card teal">
+      <div class="card-top">
+        <div class="ico">👶</div>
+        <div class="card-meta">
+          <span class="card-tag">아이 &amp; 가족</span>
+          <span class="card-title">아이 키우기 가장 좋은 도시</span>
+        </div>
+      </div>
+      <div class="items">
+        <div class="it"><div class="dot"></div><span>교육경비 120억원 확대</span></div>
+        <div class="it"><div class="dot"></div><span>어린이집 종일 돌봄·급식지원 확대</span></div>
+        <div class="it"><div class="dot"></div><span>24시간 진료체계 구축</span></div>
+        <div class="it"><div class="dot"></div><span>시립어린이병원 건립</span></div>
+      </div>
+    </div>
+
+    <div class="card violet">
+      <div class="card-top">
+        <div class="ico">🤝</div>
+        <div class="card-meta">
+          <span class="card-tag">어르신 &amp; 복지</span>
+          <span class="card-title">의료·복지 통합 돌봄</span>
+        </div>
+      </div>
+      <div class="items">
+        <div class="it"><div class="dot"></div><span>살던 집에서 의료·복지 통합서비스</span></div>
+        <div class="it"><div class="dot"></div><span>경로당 외식데이 운영</span></div>
+        <div class="it"><div class="dot"></div><span>1인 가구 병원동행서비스</span></div>
+        <div class="it"><div class="dot"></div><span>장애인 디지털 활용 교육장 확대</span></div>
+        <div class="it"><div class="dot"></div><span>스크린 파크골프장 확대</span></div>
+      </div>
+    </div>
+
+    <div class="card rose">
+      <div class="card-top">
+        <div class="ico">🚀</div>
+        <div class="card-meta">
+          <span class="card-tag">청년 자립</span>
+          <span class="card-title">청년이 살고 싶은 광진</span>
+        </div>
+      </div>
+      <div class="items">
+        <div class="it"><div class="dot"></div><span>월세·이사비 지원 확대</span></div>
+        <div class="it"><div class="dot"></div><span>역세권 저임대료 주택 공급</span></div>
+        <div class="it"><div class="dot"></div><span>AI 페스티벌·창업 주간 운영</span></div>
+        <div class="it"><div class="dot"></div><span>AI 구독료 지원</span></div>
+        <div class="it"><div class="dot"></div><span>아지트·창업이룸터 거점 구축</span></div>
+      </div>
+    </div>
+
+    <div class="card amber">
+      <div class="card-top">
+        <div class="ico">🏪</div>
+        <div class="card-meta">
+          <span class="card-tag">소상공인 &amp; 경제</span>
+          <span class="card-title">지역경제 활성화</span>
+        </div>
+      </div>
+      <div class="items">
+        <div class="it"><div class="dot"></div><span>1%대 광진형 특별융자</span></div>
+        <div class="it"><div class="dot"></div><span>중소기업육성자금 확대</span></div>
+        <div class="it"><div class="dot"></div><span>전통시장·골목형 상점가 활성화</span></div>
+      </div>
+    </div>
+
+    <div class="card green">
+      <div class="card-top">
+        <div class="ico">📢</div>
+        <div class="card-meta">
+          <span class="card-tag">소통 &amp; 참여</span>
+          <span class="card-title">현장 중심 행정</span>
+        </div>
+      </div>
+      <div class="items">
+        <div class="it"><div class="dot"></div><span>구청장과 만남 현장소통 강화</span></div>
+        <div class="it"><div class="dot"></div><span>청년참여예산제 운영</span></div>
+        <div class="it"><div class="dot"></div><span>반려견 놀이터 신규 조성</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="ft">
+    <div class="ft-l">말보다 실력으로 검증된 광진일꾼<br>주민과 긴밀히 소통하며 완성하겠습니다.</div>
+    <div class="ft-r"><span>기호 2번</span><br>김경호</div>
+  </div>
+
+</div>
+
+<script>
+async function dl() {
+  const btn = document.getElementById('dlBtn');
+  btn.textContent = '생성 중...';
+  btn.disabled = true;
+  try {
+    const el = document.getElementById('capture');
+    const canvas = await html2canvas(el, {
+      scale: 3,
+      useCORS: true,
+      backgroundColor: '#ffffff',
+      logging: false
+    });
+    const a = document.createElement('a');
+    a.download = '행복광진_공약_김경호.png';
+    a.href = canvas.toDataURL('image/png');
+    a.click();
+  } catch(e) {
+    alert('오류가 발생했습니다: ' + e.message);
+  }
+  btn.innerHTML = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg> 이미지로 저장`;
+  btn.disabled = false;
+}
+</script>
+
+
+</body></html>
